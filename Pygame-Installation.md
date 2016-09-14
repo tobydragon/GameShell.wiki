@@ -5,3 +5,4 @@
 
 
 # For PC #
+[http://www.lfd.uci.edu/~gohlke/pythonlibs/#pygame](http://www.lfd.uci.edu/~gohlke/pythonlibs/#pygame)
