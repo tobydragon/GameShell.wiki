@@ -5,7 +5,8 @@
 
 
 # For PC #
+(This is assuming you have Python 3.5 already installed)
 1. Download the appropriate wheel from here: [http://www.lfd.uci.edu/~gohlke/pythonlibs/#pygame](http://www.lfd.uci.edu/~gohlke/pythonlibs/#pygame)
 2. Open the run dialog (Win key+R) and run "cmd" to open the command line.
-3. run 'pip3.5 install path_to_the_whl_you_downloaded'
-3. Confirm that it installed correctly by running 'import pygame' in IDLE
+3. run `pip3.5 install path_to_the_whl_you_downloaded` in the command line.
+3. Confirm that it installed correctly by running `import pygame` in IDLE.
