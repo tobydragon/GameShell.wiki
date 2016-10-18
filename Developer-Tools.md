@@ -1,0 +1,2 @@
+- Pycharm (IDE)
+- GitKraken (Git control)
