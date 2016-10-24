@@ -1,4 +1,3 @@
-# GameShell Wiki
 ### Discription
  \#TODO: Write a discription of the project
 ### Installation and Tools
