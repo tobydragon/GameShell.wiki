@@ -3,6 +3,9 @@
 - https://jamesfriend.com.au/installing-pygame-python-3-mac-os-yosemite
 - http://pygame.org/wiki/macintosh
 
+# For Mac (Benjamin's method) #
+run `pip3.5 install pygame`
+Look at [this](http://pygame.org/wiki/MacCompile#Install Universal build libjpeg & libpng) for an important dependancy.
 
 # For PC #
 (This is assuming you have Python 3.5 already installed)
