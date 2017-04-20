@@ -1,5 +1,9 @@
 ### Discription
  \#TODO: Write a discription of the project
+Username/installID overrides:
+dev-no saves
+dev_save- saves, no logs/no email reporting
+Delete file to generate random username/installID (default behavior)
 ### Installation and Tools
 [[PyGame Installation|Pygame-Installation]]  
 [[Developer Tools|Developer-tools]]
