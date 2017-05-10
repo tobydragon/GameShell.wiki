@@ -11,3 +11,6 @@ Delete file to generate random username/installID (default behavior)
 [[Domain model file structure|Domain-Model-File-Format]]
 ### Internal Documentation
 [[Internal Structure|Structure]]
+
+### DL of the Cache (5-10-17)
+[https://www.dropbox.com/s/ujew5do6lzepd0w/cache.zip?dl=0](https://www.dropbox.com/s/ujew5do6lzepd0w/cache.zip?dl=0)
